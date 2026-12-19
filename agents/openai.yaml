@@ -1,7 +1,7 @@
 interface:
   display_name: 全球高管背调
   short_description: 核查中外高管履历和商业风险，追溯涉华言论原文并交叉验证独立信源
-  default_prompt: 用 $executive-due-diligence 为商业合作核查 [公司] 的 [姓名和职务]，重点追溯涉华公开发言，附原文、译文、独立证据和未核实事项。
+  default_prompt: 用 $executive-due-diligence 基于这份简历做背调，先列出可选的核查维度让我勾选，确认后再开始核查，并附原文链接、独立证据和未核实事项。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
