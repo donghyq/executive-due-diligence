@@ -4,14 +4,14 @@
 
 | 问题 | 首选入口 | 具体动作与边界 |
 |---|---|---|
-| 登记、股东、变更 | [国家企业信用信息公示系统](https://www.gsxt.gov.cn/)、注册地市场监管局 | 用统一社会信用代码核对法人主体，区分主要人员、股东、法定代表人。年报有企业自报字段，登记持股不等同最终控制 |
-| 上市、任免、承诺 | [巨潮资讯](https://www.cninfo.com.cn/)、[上交所](https://www.sse.com.cn/)、[深交所](https://www.szse.cn/)、[北交所](https://www.bse.cn/)、[全国股转系统](https://www.neeq.com.cn/) | 查招股书、问询回复、年报董监高及关联方、任免、辞职、更正、纪律处分。核委任生效日与公告日 |
+| 登记、股东、变更 | [国家企业信用信息公示系统](https://www.gsxt.gov.cn/)、注册地市场监管局 | 用统一社会信用代码核对法人主体，区分主要人员、股东、法定代表人。年报有企业自报字段，登记持股不等同最终控制。遇验证码拦截时立即降级，改查上市公司年报/招股书附注、地方监管通报或已获授权的企查查/天眼查企业端 |
+| 上市、任免、承诺 | [巨潮资讯](https://www.cninfo.com.cn/)、[上交所](https://www.sse.com.cn/)、[深交所](https://www.szse.com.cn/)、[北交所](https://www.bse.cn/)、[全国股转系统](https://www.neeq.com.cn/) | 查招股书、问询回复、年报董监高及关联方、任免、辞职、更正、纪律处分。核委任生效日与公告日 |
 | 信用、处罚 | [信用中国](https://www.creditchina.gov.cn/)、[市场监管总局](https://www.samr.gov.cn/)、地方处罚决定、[证监会](https://www.csrc.gov.cn/)及派出机构 | 搜当事人、文号、市场禁入、行政复议、撤销、更正、信用修复。区分警示函、纪律处分、行政处罚 |
 | 金融与数据 | [金融监管总局](https://www.nfra.gov.cn/)、[人民银行](https://www.pbc.gov.cn/)、[外汇局](https://www.safe.gov.cn/)、[网信办](https://www.cac.gov.cn/)、[工信部](https://www.miit.gov.cn/) | 查分局处罚、机构及直接责任人、通报与整改。涉及基金另查中基协、证券业协会的职业登记和处分 |
-| 诉讼、执行 | [裁判文书网](https://wenshu.court.gov.cn/)、[执行信息公开网](https://zxgk.court.gov.cn/)、[最高法](https://www.court.gov.cn/)、地方法院、上市公司诉讼公告 | 串联一审、二审、再审、执行案号。被执行、限消和失信分列。公开收录不全，禁止据此出具无犯罪或无诉讼证明 |
+| 诉讼、执行 | [裁判文书网](https://wenshu.court.gov.cn/)、[执行信息公开网](https://zxgk.court.gov.cn/)、[最高法](https://www.court.gov.cn/)、地方法院、上市公司诉讼公告 | 串联一审、二审、再审、执行案号。被执行、限消和失信分列。公开收录不全，禁止据此出具无犯罪或无诉讼证明。遇登录墙或验证码受限时改查上市公司重大诉讼公告、最高法与省级高院公报、监管处罚附带事实或授权司法库，并在覆盖表标“受限” |
 | 政府采购、项目 | [中国政府采购网](https://www.ccgp.gov.cn/)、[全国公共资源交易平台](https://www.ggzy.gov.cn/) | 查中标、废标、合同变更、投诉处理，核项目编号及签约方，避免把联合体业绩全部归个人 |
 | 跨境限制 | [商务部](https://www.mofcom.gov.cn/)、[出口管制信息网](https://exportcontrol.mofcom.gov.cn/)、[外交部](https://www.mfa.gov.cn/) | 分开查不可靠实体清单、出口管制管控名单、反制决定、调整及暂停实施公告，核中英文拼写、适用措施与期限 |
-| 学历、科研、知识产权 | 学校公告与学位材料、[学信网](https://www.chsi.com.cn/)授权核验、[国家知识产权局](https://www.cnipa.gov.cn/)、期刊更正与撤稿 | 校友报道不等于学位核验。发明人、申请人、权利人及法律状态分开。不得索取账户密码 |
+| 学历、科研、知识产权 | 学校公告与学位材料、[学信网](https://www.chsi.com.cn/)授权核验、[国家知识产权局](https://www.cnipa.gov.cn/)、期刊更正与撤稿 | 校友报道不等于学位核验。发明人、申请人、权利人及法律状态分开。不得索取账户密码；无候选人授权核验码时仅比对高校公告、招股书简历与论文署名，并在覆盖表标“受限” |
 | 发言与回应 | 公司投资者关系、业绩说明会、上证 e 互动、互动易、[国务院新闻办](https://www.scio.gov.cn/)、[中国政府网](https://www.gov.cn/)、主办方视频 | 核对提问与答复、出席名单、原语言轨。公司统一答复不自动归属某高管 |
 | 香港 | [披露易](https://www.hkexnews.hk/search/titlesearch.xhtml)、[公司注册处](https://www.cr.gov.hk/en/electronic/e-servicesportal/e-search.htm)、[证监会](https://www.sfc.hk/)、[司法机构](https://www.judiciary.hk/)、[立法会](https://www.legco.gov.hk/) | 用股份代号及中英文姓名查董事变更、关连交易、权益披露、执法新闻和会议纪录，核中英文版本的优先文本 |
 | 澳门 | [印务局公报](https://bo.io.gov.mo/)、[金融管理局](https://www.amcm.gov.mo/)、[法院](https://www.court.gov.mo/) | 中葡双语核公司名称、批示、许可和判决 |
